@@ -1,0 +1,52 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="crescentOuter" x1="24" y1="34" x2="156" y2="146" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7ED8FF" />
+      <stop offset="0.28" stop-color="#0D5CA8" />
+      <stop offset="0.58" stop-color="#061A5F" />
+      <stop offset="1" stop-color="#6EDCFF" />
+    </linearGradient>
+    <linearGradient id="crescentInner" x1="44" y1="48" x2="136" y2="134" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C7F4FF" />
+      <stop offset="0.42" stop-color="#1C89D4" />
+      <stop offset="1" stop-color="#0A2F88" />
+    </linearGradient>
+    <filter id="softShadow" x="8" y="22" width="164" height="142" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="7" stdDeviation="4" flood-color="#041542" flood-opacity="0.2" />
+    </filter>
+  </defs>
+  <g filter="url(#softShadow)">
+    <path
+      d="M82.5 39.5C42.5 41 20 63.5 20 93.5C20 121.5 43.5 141 82.5 141C51 128.5 36.5 111.5 36.5 90.5C36.5 68.5 52.5 51.5 82.5 39.5Z"
+      fill="url(#crescentOuter)"
+    />
+    <path
+      d="M97.5 39.5C137.5 41 160 63.5 160 93.5C160 121.5 136.5 141 97.5 141C129 128.5 143.5 111.5 143.5 90.5C143.5 68.5 127.5 51.5 97.5 39.5Z"
+      fill="url(#crescentOuter)"
+    />
+    <path
+      d="M75.5 48C48.5 56.5 33.5 72 33.5 91.5C33.5 110.5 48.5 125.5 75.5 133C56.5 119.5 47.5 105.5 47.5 90.5C47.5 74.5 56.5 60.5 75.5 48Z"
+      fill="url(#crescentInner)"
+      opacity="0.72"
+    />
+    <path
+      d="M104.5 48C131.5 56.5 146.5 72 146.5 91.5C146.5 110.5 131.5 125.5 104.5 133C123.5 119.5 132.5 105.5 132.5 90.5C132.5 74.5 123.5 60.5 104.5 48Z"
+      fill="url(#crescentInner)"
+      opacity="0.72"
+    />
+    <path
+      d="M76 42C48 46 27.5 66 27.5 92C27.5 116 48 135 76 138"
+      stroke="#A8EDFF"
+      stroke-width="3.5"
+      stroke-linecap="round"
+      opacity="0.72"
+    />
+    <path
+      d="M104 42C132 46 152.5 66 152.5 92C152.5 116 132 135 104 138"
+      stroke="#A8EDFF"
+      stroke-width="3.5"
+      stroke-linecap="round"
+      opacity="0.72"
+    />
+  </g>
+</svg>
